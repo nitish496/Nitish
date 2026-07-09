@@ -1,4 +1,6 @@
-# 👋 Hi, I'm **Nitish V. Chowdary**
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7aa2f7&height=180&section=header&text=Nitish%20V.%20Chowdary&fontSize=40&theme=tokyonight&fontAlignY=35" alt="Header" />
+</p>
 
 <div align="center">
 
@@ -73,11 +75,11 @@ public class Nitish {
 
 | Topic | Visual Progress | Status |
 | :--- | :--- | :--- |
-| **Java** | <img src="https://progress-bar.dev/100/?width=150&color=7AA2F7" alt="Java" /> | `100%` ✅ |
-| **Git & GitHub** | <img src="https://progress-bar.dev/100/?width=150&color=7AA2F7" alt="Git" /> | `100%` ✅ |
-| **DSA** | <img src="https://progress-bar.dev/80/?width=150&color=7AA2F7" alt="DSA" /> | `80%` 🔄 |
-| **AI** | <img src="https://progress-bar.dev/60/?width=150&color=7AA2F7" alt="AI" /> | `60%` 🔄 |
-| **ML** | <img src="https://progress-bar.dev/50/?width=150&color=7AA2F7" alt="ML" /> | `50%` 🔄 |
+| **Java** | <img src="https://progress-bar.xyz/100/?width=150&color=7aa2f7" alt="Java" /> | `100%` ✅ |
+| **Git & GitHub** | <img src="https://progress-bar.xyz/100/?width=150&color=7aa2f7" alt="Git" /> | `100%` ✅ |
+| **DSA** | <img src="https://progress-bar.xyz/80/?width=150&color=7aa2f7" alt="DSA" /> | `80%` 🔄 |
+| **AI** | <img src="https://progress-bar.xyz/60/?width=150&color=7aa2f7" alt="AI" /> | `60%` 🔄 |
+| **ML** | <img src="https://progress-bar.xyz/50/?width=150&color=7aa2f7" alt="ML" /> | `50%` 🔄 |
 
 </td>
 </tr>
@@ -91,14 +93,14 @@ public class Nitish {
 <tr style="border: none;">
 <td width="50%" style="border: none; vertical-align: top; padding: 10px;">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tnitish&show_icons=true&theme=tokyonight&border_radius=8" alt="GitHub Stats" style="width:100%; max-width:400px;" />
+<img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=tnitish&show_icons=true&theme=tokyonight&border_radius=8" alt="GitHub Stats" style="width:100%; max-width:400px;" />
 <br/><br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tnitish&theme=tokyonight&border_radius=8" alt="GitHub Streak" style="width:100%; max-width:400px;" />
+<img src="https://streak-stats.demolab.com/?user=tnitish&theme=tokyonight&border_radius=8" alt="GitHub Streak" style="width:100%; max-width:400px;" />
 
 </td>
 <td width="50%" style="border: none; vertical-align: top; padding: 10px;">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tnitish&layout=compact&theme=tokyonight&border_radius=8" alt="Top Langs" style="width:100%; max-width:380px;" />
+<img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=tnitish&layout=compact&theme=tokyonight&border_radius=8" alt="Top Langs" style="width:100%; max-width:380px;" />
 
 </td>
 </tr>
@@ -160,3 +162,4 @@ public class Nitish {
   <blockquote><b>💡 "Learning. Building. Improving Every Day."</b></blockquote>
   ⭐ Follow my journey as I build future-ready AI solutions!
 </div>
+
