@@ -108,6 +108,14 @@ public class Nitish {
 
 ---
 
+## Jarvis live demo
+
+Jarvis is my voice assistant that lives on my Mac. Say "Hey Jarvis" and it gives a morning briefing, plays music, adds tasks, checks the system, and always asks before it acts. Click the picture to watch the 37-second demo.
+
+<a href="assets/jarvis-demo.mp4"><img src="assets/jarvis-demo.jpg" alt="Jarvis demo video, click to watch" width="640"></a>
+
+---
+
 ## 📂 Featured Projects
 
 | Project | Description | Tech Stack | Status |
@@ -117,6 +125,7 @@ public class Nitish {
 | 🧠 **FAISS Semantic Search** | Text embedding generation using SentenceTransformers & vector database search with FAISS. | `Python` `FAISS` `PyTorch` | `Completed` ⚡ |
 | ☕ **DSA Java** | Implementation of advanced data structures, sorting algorithms, and LeetCode challenges. | `Java` `DSA` | `Active` ☕ |
 | 🌦 **Weather Checker 2.0** | Console application fetching live regional weather statistics and alerts via open API integrations. | `Python` `Requests` | `Completed` 🌦 |
+| 🎙️ **Jarvis** | Voice assistant on my Mac: morning briefing, music, tasks, mail and calendar, and it asks before it acts. [Watch the demo](#jarvis-live-demo) | `Gemini` `Voice AI` `macOS` | `Active` 🎙️ |
 | 🌐 **Portfolio Website** | Modern interactive personal portfolio website showcasing all projects. | `HTML` `CSS` `JS` | `In Progress` 🌐 |
 
 ---
