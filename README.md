@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-7AA2F7?style=for-the-badge&logo=googlesheets&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=tnitish&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=nitish496&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
 
 </div>
@@ -93,14 +93,14 @@ public class Nitish {
 <tr style="border: none;">
 <td width="50%" style="border: none; vertical-align: top; padding: 10px;">
 
-<img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=tnitish&show_icons=true&theme=tokyonight&border_radius=8" alt="GitHub Stats" style="width:100%; max-width:400px;" />
+<img src="https://github-readme-stats.vercel.app/api?username=nitish496&show_icons=true&theme=tokyonight&border_radius=8" alt="GitHub Stats" style="width:100%; max-width:400px;" />
 <br/><br/>
-<img src="https://streak-stats.demolab.com/?user=tnitish&theme=tokyonight&border_radius=8" alt="GitHub Streak" style="width:100%; max-width:400px;" />
+<img src="https://streak-stats.demolab.com/?user=nitish496&theme=tokyonight&border_radius=8" alt="GitHub Streak" style="width:100%; max-width:400px;" />
 
 </td>
 <td width="50%" style="border: none; vertical-align: top; padding: 10px;">
 
-<img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=tnitish&layout=compact&theme=tokyonight&border_radius=8" alt="Top Langs" style="width:100%; max-width:380px;" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitish496&layout=compact&theme=tokyonight&border_radius=8" alt="Top Langs" style="width:100%; max-width:380px;" />
 
 </td>
 </tr>
